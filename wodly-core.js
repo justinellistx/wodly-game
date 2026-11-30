@@ -49,7 +49,8 @@
     bd('vintage', 'Vintage', 'board-vintage.jpg'),
     bd('july4th', 'July 4th', 'board-july4th.jpg'),
     bd('halloween', 'Halloween', 'board-halloween.jpg'),
-    bd('thanksgiving', 'Thanksgiving', 'board-thanksgiving.jpg')
+    bd('thanksgiving', 'Thanksgiving', 'board-thanksgiving.jpg'),
+    bd('christmas', 'Christmas', 'board-christmas.jpg')
   ];
 
   // Pre-made workout decks. Movements are generic; names are playful homages, not official.
@@ -58,6 +59,8 @@
     { id:'merph',  name:'Merph',  cat:'Benchmark', note:'Hero tribute', mv:{hearts:'Pull-ups',diamonds:'Push-ups',clubs:'Air Squats',spades:'Burpees'}, aceReps:400, aceMove:'m Run' },
     { id:'cinda',  name:'Cinda',  cat:'Benchmark', note:'The bodyweight classic', mv:{hearts:'Pull-ups',diamonds:'Push-ups',clubs:'Air Squats',spades:'Sit-ups'}, aceReps:10, aceMove:'Burpees' },
     { id:'frenn',  name:'Frenn',  cat:'Benchmark', note:'Fast & spicy', mv:{hearts:'Thrusters',diamonds:'Pull-ups',clubs:'Air Squats',spades:'Push Press'}, aceReps:5, aceMove:'Burpees' },
+    { id:'jinglewod', name:'Christmas WOD', cat:'Holiday', note:'Christmas special, no equipment — earn the cookies', mv:{hearts:'Reindeer High Knees',diamonds:'Gingerbread Push-ups',clubs:'Snowman Squats',spades:'Present Wrap Lunges'}, aceReps:12, aceMove:'Sleigh Ride Burpees', aceUnit:'reps' },
+    { id:'sleighride', name:'Sleigh the WOD (gym)', cat:'Holiday', note:'Christmas class WOD — Rx 95/65 thrusters, row, box jumps, pull-ups · ace 12 burpees (12 days!)', mv:{hearts:'Candy Cane Thrusters (95/65)',diamonds:'North Pole Row (cal)',clubs:'Chimney Box Jumps (24/20)',spades:'Reindeer Pull-ups'}, units:{hearts:'reps',diamonds:'cal',clubs:'reps',spades:'reps'}, aceReps:12, aceMove:'Naughty List Burpees', aceUnit:'reps' },
     { id:'turkeyburn', name:'Turkey WOD (gym) · Feast Mode', cat:'Holiday', note:'Thanksgiving class WOD — Rx 135/95 cleans, bike, lunges, C2B · ace 15 synchro burpees · standard deck', mv:{hearts:'Cornbread Cleans (135/95)',diamonds:'Sweet Potato Bike (cal)',clubs:'Leftover Lunges',spades:'Turkey Leg C2B Pull-ups'}, units:{hearts:'reps',diamonds:'cal',clubs:'reps',spades:'reps'}, aceReps:15, aceMove:'Synchro Burpees', aceUnit:'reps', deckSz:'standard' },
     { id:'monstermash', name:'Monster Mash', cat:'Holiday', note:'Halloween special — zombies, ghosts & graveyard grinders', mv:{hearts:'Zombie Walk Lunges',diamonds:'Ghost Jacks',clubs:'Grave Diggers (Burpees)',spades:'Mummy Sit-ups'}, aceReps:13, aceMove:'Haunted Air Squats' },
     { id:'gobble', name:'Turkey WOD', cat:'Holiday', note:'Thanksgiving special, no equipment — earn the pie', mv:{hearts:'Turkey Trot High Knees',diamonds:'Pumpkin Pie Push-ups',clubs:'Stuffing Squats',spades:'Wishbone Sit-ups'}, aceReps:11, aceMove:'Food Coma Burpees' },

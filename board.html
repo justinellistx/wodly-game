@@ -265,6 +265,7 @@
 </style>
 <script src="/wodly-halloween.js"></script>
 <script src="/wodly-thanksgiving.js"></script>
+<script src="/wodly-christmas.js"></script>
 </head>
 <body>
 <div class="disc-overlay" id="discOverlay">
@@ -650,7 +651,7 @@ loadSettings();
     sp.forEach(p=>{SMART[p.id]=p;const o=document.createElement('option');o.value=p.id;o.textContent=p.name;og.appendChild(o);});
     sel.insertBefore(og,sel.children[1]||null);}catch(e){}})();
 })();
-// Seasonal defaults: ?board=<id>&preset=<id> preselect a theme/deck; during Halloween weekend the spooky board is the default.
+// Seasonal defaults: ?board=<id>&preset=<id> preselect a theme/deck; during a holiday season (Halloween, Thanksgiving week, Christmas) that board is the default.
 (function(){try{const p=new URLSearchParams(location.search);const HW=window.WODLY_SEASON||window.WODLY_HW||{};
   let b=p.get('board');if(!b&&HW.on)b=HW.board;
   if(b&&(W.BOARDS||[]).some(x=>x.id===b)){selBoard=b;paintBoardSel();}
