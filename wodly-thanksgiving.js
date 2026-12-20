@@ -69,7 +69,8 @@
     var hs = document.createElement('style');
     hs.textContent = ''
       + 'body.tg-home{background:radial-gradient(circle at 50% -8%,#3a200c,#120a05 58%,#0a0705) !important;}'
-      + 'body.tg-home:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url(/assets/board-thanksgiving.jpg) center top/cover no-repeat;opacity:.16;}'
+      + 'html:has(body.tg-home){background:#070a08;}'
+      + '.tg-bg{position:fixed;top:0;left:0;right:0;bottom:0;z-index:0;pointer-events:none;background:url(/assets/board-thanksgiving.jpg) center top/cover no-repeat;opacity:.16;}'
       + '.tg-pill{display:inline-flex;align-items:center;gap:8px;margin:-6px auto 14px;padding:6px 14px;border-radius:999px;font:900 12px/1 system-ui,sans-serif;letter-spacing:2px;color:#ffd9a3;background:rgba(122,46,18,.55);border:1px solid rgba(245,166,35,.45);}'
       + '.tg-card{display:flex;align-items:center;gap:14px;text-decoration:none;margin:0 0 16px;padding:12px 14px;border-radius:18px;background:linear-gradient(135deg,#3b1a08,#5a2a0c 55%,#2a1205);border:1.5px solid rgba(245,166,35,.65);animation:tgCardGlow 3s ease-in-out infinite;text-align:left;}'
       + '@keyframes tgCardGlow{0%,100%{box-shadow:0 0 18px rgba(230,120,30,.2)}50%{box-shadow:0 0 34px rgba(230,120,30,.5)}}'
@@ -94,7 +95,7 @@
       + '.tg-cd .tip a{color:#f5a623;font-weight:800;}'
       + '@media (prefers-reduced-motion:reduce){.tg-card{animation:none}}';
     document.head.appendChild(hs);
-    document.body.classList.add('tg-home');
+    document.body.classList.add('tg-home'); var bg = document.createElement('div'); bg.className = 'tg-bg'; bg.setAttribute('aria-hidden', 'true'); document.body.insertBefore(bg, document.body.firstChild);
     var tag = document.querySelector('.tagline');
     if (tag) { var p = document.createElement('div'); p.className = 'tg-pill'; p.textContent = '🍂 HAPPY THANKSGIVING 🦃'; tag.parentNode.insertBefore(p, tag.nextSibling); }
     var vid = document.querySelector('.hero-vid');

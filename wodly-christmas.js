@@ -58,7 +58,8 @@
     var hs = document.createElement('style');
     hs.textContent = ''
       + 'body.xm-home{background:radial-gradient(circle at 50% -8%,#3a0f12,#0d1410 60%,#070a08) !important;}'
-      + 'body.xm-home:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url(/assets/board-christmas.jpg) center top/cover no-repeat;opacity:.16;}'
+      + 'html:has(body.xm-home){background:#070a08;}'
+      + '.xm-bg{position:fixed;top:0;left:0;right:0;bottom:0;z-index:0;pointer-events:none;background:url(/assets/board-christmas.jpg) center top/cover no-repeat;opacity:.16;}'
       + '.xm-pill{display:inline-flex;align-items:center;gap:8px;margin:-6px auto 14px;padding:6px 14px;border-radius:999px;font:900 12px/1 system-ui,sans-serif;letter-spacing:2px;color:#ffe3a3;background:rgba(120,18,24,.55);border:1px solid rgba(245,190,60,.45);}'
       + '.xm-card{display:flex;align-items:center;gap:14px;text-decoration:none;margin:0 0 16px;padding:12px 14px;border-radius:18px;background:linear-gradient(135deg,#0f3a22,#145a32 55%,#0a2414);border:1.5px solid rgba(245,190,60,.65);animation:xmCardGlow 3s ease-in-out infinite;text-align:left;}'
       + '@keyframes xmCardGlow{0%,100%{box-shadow:0 0 18px rgba(220,40,40,.2)}50%{box-shadow:0 0 34px rgba(220,40,40,.5)}}'
@@ -83,7 +84,7 @@
       + '.xm-cd .tip a{color:#f5be3c;font-weight:800;}'
       + '@media (prefers-reduced-motion:reduce){.xm-card{animation:none}}';
     document.head.appendChild(hs);
-    document.body.classList.add('xm-home');
+    document.body.classList.add('xm-home'); var bg = document.createElement('div'); bg.className = 'xm-bg'; bg.setAttribute('aria-hidden', 'true'); document.body.insertBefore(bg, document.body.firstChild);
     var tag = document.querySelector('.tagline');
     if (tag) { var p = document.createElement('div'); p.className = 'xm-pill'; p.textContent = '🎄 MERRY CHRISTMAS ❄️'; tag.parentNode.insertBefore(p, tag.nextSibling); }
     var vid = document.querySelector('.hero-vid');
